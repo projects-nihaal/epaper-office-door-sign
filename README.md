@@ -2,8 +2,6 @@
 
 A battery-powered door sign that shows an occupant’s status on a 2.9″ e-paper display. The message is updated over Wi-Fi from a text file, and swiping past two infrared sensors switches to preset messages.
 
-Bachelor thesis, Mechatronics Systems Engineering, Hochschule Rhein-Waal (2026).
-
 ## Photos
 
 &nbsp;
