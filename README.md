@@ -31,6 +31,10 @@ Bachelor thesis, Mechatronics Systems Engineering, Hochschule Rhein-Waal (2026).
 | PCB | Two-layer carrier board, designed in Fusion 360 and fabricated |
 | Enclosure | Two-part case, designed in Fusion 360 |
 
+### Single-board revision
+
+A single-board ESP32-S3 version has also been designed. The pin mapping and setup below are for the ESP32-S2 build.
+
 ### Pin mapping
 
 | Signal | GPIO |
@@ -60,9 +64,8 @@ Bachelor thesis, Mechatronics Systems Engineering, Hochschule Rhein-Waal (2026).
 
 ## Power
 
-The board sleeps between checks, wakes on a timer or sensor, and switches Wi-Fi off before going back to sleep. The always-on IR sensors are the main load, so duty-cycling them is the next improvement.
+The board sleeps between checks, wakes on a timer or sensor, and switches Wi-Fi off before going back to sleep. The always-on IR sensors are the main load.
 
-## Limitations and future work
+## Limitations
 
 - The HTTPS connection does not verify the server certificate (`setInsecure`), and there is no message authentication.
-- Next steps: duty-cycle the sensors and move to a single-board design.
